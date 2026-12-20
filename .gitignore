@@ -1,0 +1,77 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+service-account*.json
+
+# IDE and editor local state
+.vscode/*.local*
+.idea/
+*.code-workspace
+
+# Browser sessions and Playwright artifacts
+user-data-dir/
+chrome-profile*/
+ms-playwright/
+browser-data/
+browser-profile*/
+sessions/
+playwright-report/
+test-results/
+traces/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs and runtime output
+*.log
+logs/
+run-output/
+
+# Test execution and QA artifacts
+artifacts/
+screenshots/
+videos/
+downloads/
+reports/
+allure-results/
+allure-report/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# macOS local files
+.DS_Store
+.AppleDouble
+.LSOverride
